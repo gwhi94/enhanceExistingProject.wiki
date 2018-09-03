@@ -2,15 +2,43 @@
 
 Performance audit taken using Googles lighthouse audit service.
 
-todolistme took 9.6 seconds for the contents to be visually populated, 3.3 seconds until the websites primary content is visible and fully interactive at 11.8 seconds. 
-It has a performance index of 34/100, best practices score of 69/100 and a progressive web app score of 18/100. 
+Performance metrics:
 
-In comparison our app took 2.9 seconds for the contents to be visually populated, 4.6 seconds until the websites primary content is visible and fully interactive at 6.3 seconds it has a performance index of 74/100, a best practices score of 74/100 and a progressive web app score of 27/100. As you can see our web app beats the competitor in all categories listed above, other than loading the primary content, but is quicker to load overall.
+**todolistme**
 
-In order to improve the competitors web app, the following could be done:
+**Contents to be visually populated:** 9.6 seconds
+**Websites primary content is visible:** 3.3 seconds
+**Website fully interactive at:** 11.8 seconds
+**Performance index:** 34/100
+**Best practices score:** 69/100
+**Progressive App Score:** 18/100
 
-1. Pre load key requests, consider using <link rel=preload> to prioritise fetching late discovered resources earlier on.
-2. 
+**Our App**
+
+**Contents to be visually populated:** 2.9 seconds
+**Websites primary content is visible:** 4.6 seconds
+**Website fully interactive at:** 6.3 seconds
+**Performance index:** 73/100
+**Best practices score:** 75/100
+**Progressive App Score:** 27/100
+
+As you can see our web app beats the competitor in almost all categories listed above, other than loading the primary content, but is quicker to load overall.
+
+In order to improve the competitors web app, the following could be done for **performance**:
+
+**1.** Eliminate render blocking resources, critical scripts can be delivered inline and non critical scripts delivered using 'async' or 'defer' . For CSS stylesheets, split them into separate files and adding a media attribute to each stylesheet link. Then organise them using a media query depending on what device the user is using, this allows the browser to call only the stylesheet needed for that device.
+
+**2.** Improve ad loading times. One particular ad took almost 0.5 seconds to load, with a file size of 49.2kb, there are 3 total ads on the page, consider reducing these for better performance.
+
+**3.** Image streamlining, with a total of 37 loaded images and a collective loading time of around 5 seconds, consideration needs to be taken on whether they are all necessary, for example the background image (129kb) takes 1.2 seconds to load, perhaps no background would work better here, given the purpose of the app.  
+
+**4.** Viewport meta tag should be included to cater for mobile devices efficiently and increase performance.
+
+**5.** JavaScript should be minified, this will give an estimated loading boost of 0.28 seconds
+
+**6** Serving images in next gen formats such as JPEG 2000 offers better compression than older formats such as PNG and standard JPEG
+
+**7** JS parsing, compiling and execution take a total of 9.8 seconds, with script evaluation on its own taking almost 6 seconds, this could be sped up by delivering the JS in smaller payloads.
 
 
 
