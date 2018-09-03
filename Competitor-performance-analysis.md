@@ -6,7 +6,7 @@ Performance metrics:
 
 **todolistme**
 
-**Contents to be visually populated:** 9.6 seconds </br>
+**Contents to be visually populated:** 9.6 seconds <br/>
 **Websites primary content is visible:** 3.3 seconds
 **Website fully interactive at:** 11.8 seconds
 **Performance index:** 34/100
@@ -38,7 +38,9 @@ In order to improve the competitors web app, the following could be done for **p
 
 **6.** Serving images in next gen formats such as JPEG 2000 offers better compression than older formats such as PNG and standard JPEG
 
-**7.** JS parsing, compiling and execution take a total of 9.8 seconds, with script evaluation on its own taking almost 6 seconds, this could be sped up by delivering the JS in smaller payloads.
+**7.** Main thread work takes a total of 9.8 seconds, with script evaluation on its own taking almost 6 seconds, this could be sped up by delivering the JS in smaller payloads.
+
+**8.** Put all CSS in one file and minify it, currently there are two CSS files unminified. 
 
 
 
