@@ -15,11 +15,11 @@ Performance metrics:
 
 **Our App** <br/>
 
-**Contents to be visually populated:** 2.9 seconds
-**Websites primary content is visible:** 4.6 seconds
-**Website fully interactive at:** 6.3 seconds
-**Performance index:** 73/100
-**Best practices score:** 75/100
+**Contents to be visually populated:** 2.9 seconds<br/>
+**Websites primary content is visible:** 4.6 seconds<br/>
+**Website fully interactive at:** 6.3 seconds<br/>
+**Performance index:** 73/100<br/>
+**Best practices score:** 75/100<br/>
 **Progressive App Score:** 27/100<br/>
 
 As you can see our web app beats the competitor in almost all categories listed above, other than loading the primary content, but is quicker to load overall.<br/>
