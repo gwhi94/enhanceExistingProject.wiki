@@ -36,14 +36,6 @@ The view.js file takes the template as an argument and creates a new View object
 
 
 
-
-
-
-
-
-
-
-
 # Performance analysis of app and competitor app 
 
 **Competitor** - http://todolistme.net/ 
@@ -64,19 +56,19 @@ Performance metrics:
 **Our App** <br/>
 
 **Contents to be visually populated:** 2.9 seconds<br/>
-**Websites primary content is visible:** 4.6 seconds<br/>
-**Website fully interactive at:** 6.3 seconds<br/>
-**Performance index:** 73/100<br/>
-**Best practices score:** 75/100<br/>
+**Websites primary content is visible:** 2.9 seconds<br/>
+**Website fully interactive at:** 3.9 seconds<br/>
+**Performance index:** 91/100<br/>
+**Best practices score:** 81/100<br/>
 **Progressive App Score:** 27/100<br/>
 
-As you can see our web app beats the competitor in almost all categories listed above, other than loading the primary content, but is quicker to load overall.<br/>
+As you can see our web app beats the competitor in all categories listed above, more than doubling the speed of time to fully interactive.<br/>
 
 In order to improve the competitors web app, the following could be done for **performance**:<br/>
 
-**1.** Eliminate render blocking resources, critical scripts can be delivered inline and non critical scripts delivered using 'async' or 'defer' . For CSS stylesheets, split them into separate files and adding a media attribute to each stylesheet link. Then organise them using a media query depending on what device the user is using, this allows the browser to call only the stylesheet needed for that device.<br/>
+**1.** Eliminate render blocking resources, critical scripts can be delivered inline and non critical scripts delivered using 'async' or 'defer' . For CSS stylesheets, split them into separate files and adding a media attribute to each stylesheet link. Then organise them using a media query depending on what device the user is using, this allows the browser to call only the stylesheet needed for that device. This will give a speed improvement of 0.32 seconds.<br/>
 
-**2.** Improve ad loading times. One particular ad took almost 0.5 seconds to load, with a file size of 49.2kb, there are 3 total ads on the page, consider reducing these for better performance.<br/>
+**2.** Improve ad loading times. One particular ad took almost 0.5 seconds to load, with a file size of 49.2kb, there are 3 total ads on the page, consider reducing these or resizing current ads for better performance. Also ensure all tags are loaded asynchronous <br/>
 
 **3.** Image streamlining, with a total of 37 loaded images and a collective loading time of around 5 seconds, consideration needs to be taken on whether they are all necessary, for example the background image (129kb) takes 1.2 seconds to load, perhaps no background would work better here, given the purpose of the app. <br/> 
 
@@ -89,6 +81,8 @@ In order to improve the competitors web app, the following could be done for **p
 **7.** Main thread work takes a total of 9.8 seconds, with script evaluation on its own taking almost 6 seconds, this could be sped up by delivering the JS in smaller payloads.<br/>
 
 **8.** Put all CSS in one file and minify it, currently there are two CSS files unminified. <br/>
+
+**9.** Improve 3G loading times, currently on a 3G connection the time to fully interactive is over 10 seconds, greatly reducing the portability of the app.
 
 
 
