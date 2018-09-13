@@ -66,10 +66,10 @@ As you can see our web app beats the competitor in all categories listed above, 
 
 **However there are a few areas in which can be improved to boost performance, these are:**
 
-**1.** Consider delivering critical JavaScript inline rather than from external files<br/>
-**2.** Minify JavaScript before deployment, this will reduce file size and cut down load times as there is less text to parse<br/>
-**3.** Use viewport meta tag to improve performance on mobile devices.<br/>
-**4.** Potentially combine external JavaScript files into one, or cut down on code in external files and deliver inline, as the external JavaScript files are taking a combined 2 seconds to load.<br/>
+**1.** Consider delivering critical JavaScript inline rather than from external files<br/><br/>
+**2.** Minify JavaScript before deployment, this will reduce file size and cut down load times as there is less text to parse<br/><br/>
+**3.** Use viewport meta tag to improve performance on mobile devices.<br/><br/>
+**4.** Potentially combine external JavaScript files into one, or cut down on code in external files and deliver inline, as the external JavaScript files are taking a combined 2 seconds to load.<br/><br/>
 
 In order to improve the competitors web app, the following could be done for **performance**:<br/>
 
