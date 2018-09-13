@@ -64,6 +64,13 @@ Performance metrics:
 
 As you can see our web app beats the competitor in all categories listed above, more than doubling the speed of time to fully interactive.<br/>
 
+**However there are a few areas in which can be improved to boost performance, these are:**
+
+**1.** Consider delivering critical JavaScript inline rather than from external files
+**2.** Minify JavaScript before deployment, this will reduce file size and cut down load times as there is less text to parse
+**3.** Use viewport meta tag to improve performance on mobile devices.
+**4.** Potentially combine external JavaScript files into one, or cut down on code in external files and deliver inline, as the external JavaScript files are taking a combined 2 seconds to load.
+
 In order to improve the competitors web app, the following could be done for **performance**:<br/>
 
 **1.** Eliminate render blocking resources, critical scripts can be delivered inline and non critical scripts delivered using 'async' or 'defer' . For CSS stylesheets, split them into separate files and adding a media attribute to each stylesheet link. Then organise them using a media query depending on what device the user is using, this allows the browser to call only the stylesheet needed for that device. This will give a speed improvement of 0.32 seconds.<br/>
