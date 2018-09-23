@@ -91,6 +91,9 @@ In order to improve the competitors web app, the following could be done for **p
 
 **9.** Improve 3G loading times, currently on a 3G connection the time to fully interactive is over 10 seconds, greatly reducing the portability of the app.
 
+#Testing
 
+Testing of the project was done using Jasmine, Jasmine us a behavior driven development framework used to test JavaScript code. A test suite begins with a call to the global function 'describe' with two parameters, a string and a function, the string being the name of the test suite or spec and the function contains the block of code to execute to implement the suite.
+<br/>
+Specs contain one or more expectations that test the code, a spec is defined by calling the global function 'it' which also takes a string and a function as an argument, an expectation in jasmine is an assertion that is either true or false, for example if a spec returns all true then it has passed, if it returns one or more as false, then it has failed.
 
- 
