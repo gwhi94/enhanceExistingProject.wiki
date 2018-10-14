@@ -40,6 +40,8 @@ The **view.js** file takes the template as an argument and creates a new View ob
 
 **Competitor** - http://todolistme.net/ 
 
+![competitorperformance](https://user-images.githubusercontent.com/40371755/46922488-c432ac00-d001-11e8-8940-4b8a3c48157d.png)
+
 Performance audit taken using Googles lighthouse audit service.
 
 Performance metrics:
@@ -54,6 +56,7 @@ Performance metrics:
 **Progressive App Score:** 18/100 <br/>
 
 **Our App** <br/>
+![ourappperformance](https://user-images.githubusercontent.com/40371755/46922498-d9a7d600-d001-11e8-836f-ec2857738d96.png)
 
 **Contents to be visually populated:** 2.9 seconds<br/>
 **Websites primary content is visible:** 2.9 seconds<br/>
