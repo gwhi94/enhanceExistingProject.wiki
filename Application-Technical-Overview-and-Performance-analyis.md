@@ -48,22 +48,22 @@ Performance metrics:
 
 **todolistme**<br/>
 
-**Contents to be visually populated:** 9.6 seconds <br/>
-**Websites primary content is visible:** 3.3 seconds <br/>
-**Website fully interactive at:** 11.8 seconds <br/>
-**Performance index:** 34/100 <br/>
-**Best practices score:** 69/100 <br/>
-**Progressive App Score:** 18/100 <br/>
+**Able to handle user input after:** 8.4 seconds<br/>
+**Websites primary content is visible:** 2.1 seconds <br/>
+**Website fully interactive at:** 8.96 seconds <br/>
+**Performance index:** 59/100 <br/>
+**Best practices score:** 73/100 <br/>
+**Progressive App Score:** 35/100 <br/>
 
 **Our App** <br/>
 ![ourappperformance](https://user-images.githubusercontent.com/40371755/46922498-d9a7d600-d001-11e8-836f-ec2857738d96.png)
 
-**Contents to be visually populated:** 2.9 seconds<br/>
-**Websites primary content is visible:** 2.9 seconds<br/>
-**Website fully interactive at:** 3.9 seconds<br/>
-**Performance index:** 91/100<br/>
-**Best practices score:** 81/100<br/>
-**Progressive App Score:** 27/100<br/>
+**Able to handle user input after:** 4.2 seconds<br/>
+**Websites primary content is visible:** 2.7 seconds<br/>
+**Website fully interactive at:** 4.9 seconds<br/>
+**Performance index:** 83/100<br/>
+**Best practices score:** 80/100<br/>
+**Progressive App Score:** 35/100<br/>
 
 As you can see our web app beats the competitor in all categories listed above, more than doubling the speed of time to fully interactive.<br/>
 
