@@ -105,5 +105,5 @@ In order to improve the competitors web app, the following could be done for **p
 * Expectations are built using the 'expect' function, this takes a value which is called the actual and using a mather function compares to the expected value. 
 Any matcher can evaluate to a negative assertion by inserting a 'not' before calling the matcher.
 
-
+Written tests can be found in ControllerSpec.js and the results of the tests are viewed when running SpecRunner.html
 
