@@ -57,6 +57,8 @@ Performance metrics:
 **Best practices score:** 73/100 <br/>
 **Progressive App Score:** 35/100 <br/>
 
+**Total download size is around 1.8Mb**
+
 **Our App** <br/>
 ![ourappperformance](https://user-images.githubusercontent.com/40371755/46922498-d9a7d600-d001-11e8-836f-ec2857738d96.png)
 
@@ -66,6 +68,8 @@ Performance metrics:
 **Performance index:** 83/100<br/>
 **Best practices score:** 80/100<br/>
 **Progressive App Score:** 35/100<br/>
+
+**Total download size is around 50.0Kb**
 
 As you can see our web app beats the competitor in all categories listed above, more than doubling the speed of time to fully interactive.<br/>
 
