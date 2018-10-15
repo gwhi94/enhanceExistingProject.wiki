@@ -1,5 +1,7 @@
 # Technical Overview of Application 
 
+**How to use -- run npm install and open the index.html file in a browser**
+
 The general purpose of this JavaScript application is to offer the user a fully functional to do list.
 It performs all the operations you would expect from such an app such as, write to-dos, complete to-dos, edit to-dos, complete all to-dos and filter and clear to-dos. <br/>
 
