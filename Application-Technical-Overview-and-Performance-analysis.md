@@ -37,8 +37,9 @@ The **view.js** file takes the template as an argument and creates a new View ob
 
 
 
-
 # Performance analysis of app and competitor app 
+
+**Both the competitor app and our app has been tested with cache disabled, to prevent skewing of test results  **
 
 **Competitor** - http://todolistme.net/ 
 
